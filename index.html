@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ふたりの話題ガチャ</title>
+  <!-- カワイイ・ふんわり系のGoogleフォントを読み込み -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>話題ガチャ 🌟</h1>
+    
+    <!-- ここにスロットの結果が表示されます -->
+    <div id="slot-screen" class="slot-screen">
+      <p id="question-text">下のボタンを押してね！</p>
+    </div>
+
+    <!-- ジャンル別のボタン -->
+    <div class="button-group">
+      <button onclick="startSlot('daily')" class="btn btn-daily">日常の話 ☕</button>
+      <button onclick="startSlot('love')" class="btn btn-love">恋愛の話 💕</button>
+      <button onclick="startSlot('if')" class="btn btn-if">もしも話 ☁️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
