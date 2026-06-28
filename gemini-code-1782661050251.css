@@ -1,0 +1,94 @@
+/* 全体の設定 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  background-color: #fff0f5; /* ふんわりした薄いピンクベージュ */
+  color: #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 中央の白いパネル */
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 25px; /* 角を丸く */
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.3); /* ピンク系の優しい影 */
+  text-align: center;
+  max-width: 350px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 24px;
+  color: #ff9a9e;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* スロットの表示画面 */
+.slot-screen {
+  background-color: #fdfbfb;
+  border: 4px dashed #ffcad4; /* 可愛らしい点線ボーダー */
+  border-radius: 15px;
+  padding: 30px 20px;
+  min-height: 80px; /* 文字が変わってもガタガタしないように高さを確保 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  transition: opacity 0.1s;
+}
+
+/* スロット回転中のエフェクト */
+.spinning {
+  opacity: 0.6;
+}
+
+#question-text {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ボタン群のレイアウト */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ボタンの共通デザイン */
+.btn {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 15px;
+  border: none;
+  border-radius: 50px; /* カプセル型に丸める */
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ボタンを押したときのへこむ動き */
+.btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* スロット回転中（ボタン無効時）のデザイン */
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* 各ボタンの色（パステルカラー） */
+.btn-daily { background-color: #a1c4fd; color: #fff; } /* パステルブルー */
+.btn-love { background-color: #ffb199; color: #fff; } /* パステルオレンジピンク */
+.btn-if { background-color: #e2f0cb; color: #555; } /* パステルグリーン */
